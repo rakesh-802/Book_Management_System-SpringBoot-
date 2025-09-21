@@ -1,0 +1,14 @@
+@charset "UTF-8";
+.navbar .nav-link:hover{
+	background-color: #888888;
+	border-radius: 4px;
+}
+a.my-btn:hover{
+	background-color: red;
+}
+a.my-green:hover{
+	background-color: green;
+}
+a.my-blue:hover{
+	background-color: blue;
+}
